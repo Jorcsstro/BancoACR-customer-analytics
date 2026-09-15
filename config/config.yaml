@@ -1,0 +1,15 @@
+project:
+  random_seed: 42
+  records: 45200
+  selected_k: 4
+  k_min: 2
+  k_max: 7
+  silhouette_sample: 5000
+  top_n: 200
+
+paths:
+  raw_csv: data/raw/customers_synthetic.csv
+  database: data/acr_analytics.db
+  processed_csv: data/processed/customers_segmented.csv
+  top_customers_csv: data/processed/top_200_customers.csv
+  output_dir: outputs

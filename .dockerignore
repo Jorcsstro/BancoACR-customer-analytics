@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+data/raw/*.csv
+data/processed/customers_segmented.csv
+data/acr_analytics.db

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+data/raw/*.csv
+!data/raw/.gitkeep
+data/processed/customers_segmented.csv
+data/acr_analytics.db
+*.db-journal
+.DS_Store

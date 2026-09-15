@@ -1,0 +1,201 @@
+customer_id,birth_date,age,employment,marital_status,education,in_arrears,annual_average_balance,has_mortgage,has_consumer_loan,preferred_contact,advisor_contacts,has_investments,product_count,age_band,cluster,segment_name,campaign_score,priority_rank
+135033,1990-01-09,36,Gerente,Casado,Universitario,0,9936274,1,0,Celular,3,0,1,Under 45,3,Digital Mortgage Families,100.0,1
+116772,1990-03-13,36,Gerente,Casado,Universitario,0,8544437,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,100.0,2
+104574,1986-12-27,39,Gerente,Casado,Universitario,0,8444820,1,1,Celular,3,0,2,Under 45,3,Digital Mortgage Families,100.0,3
+113521,1989-12-01,36,Empresario,Casado,Universitario,0,3968439,0,0,Celular,2,0,0,Under 45,3,Digital Mortgage Families,100.0,4
+119065,1988-10-24,37,Gerente,Casado,Universitario,0,3558431,1,0,Emailing,2,0,1,Under 45,0,Traditional Mortgage Families,100.0,5
+118922,1990-04-07,36,Gerente,Soltero,Universitario,0,3482783,0,0,Celular,1,0,0,Under 45,1,Professional Singles,100.0,6
+144720,1988-08-09,37,Empresario,Divorciado,Universitario,0,3189667,1,0,Fono Particular,1,0,1,Under 45,2,Independent Customers,100.0,7
+111994,1988-02-23,38,Gerente,Soltero,Universitario,0,3017891,0,1,Celular,4,0,1,Under 45,1,Professional Singles,100.0,8
+120433,1986-10-13,39,Empresario,Casado,Universitario,0,2900530,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,100.0,9
+119897,1988-01-13,38,Gerente,Casado,Universitario,0,2379979,1,0,Celular,3,0,1,Under 45,3,Digital Mortgage Families,100.0,10
+114191,1990-04-04,36,Gerente,Casado,Universitario,0,2026808,0,0,Celular,3,0,0,Under 45,3,Digital Mortgage Families,100.0,11
+127678,1989-09-09,36,Gerente,Casado,Universitario,0,2007512,1,0,Celular,3,0,1,Under 45,3,Digital Mortgage Families,100.0,12
+129358,1989-03-06,37,Técnico,Divorciado,Universitario,0,7034281,0,0,Emailing,3,0,0,Under 45,2,Independent Customers,98.0,13
+129664,1988-07-10,37,Técnico,Soltero,Universitario,0,4889567,0,0,Fono Particular,4,0,0,Under 45,1,Professional Singles,98.0,14
+100733,1987-07-20,38,Técnico,Casado,Universitario,0,4386345,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,98.0,15
+118475,1986-09-08,39,Técnico,Casado,Universitario,0,2349496,0,1,Celular,2,0,1,Under 45,3,Digital Mortgage Families,98.0,16
+128550,1989-02-21,37,Técnico,Casado,Universitario,0,2306080,1,0,Emailing,5,0,1,Under 45,0,Traditional Mortgage Families,98.0,17
+129011,1987-06-25,38,Trabajador Dependiente,Casado,Universitario,0,40439886,0,0,Fono Particular,1,0,0,Under 45,0,Traditional Mortgage Families,97.0,18
+121241,1989-09-06,36,Trabajador Dependiente,Casado,Universitario,0,21026244,0,0,Emailing,4,0,0,Under 45,0,Traditional Mortgage Families,97.0,19
+103263,1987-06-06,38,Trabajador Dependiente,Casado,Universitario,0,10480497,1,1,Fono Particular,2,0,2,Under 45,0,Traditional Mortgage Families,97.0,20
+123185,1990-04-21,36,Trabajador Dependiente,Casado,Universitario,0,8111864,1,1,Emailing,4,1,3,Under 45,0,Traditional Mortgage Families,97.0,21
+109050,1989-04-01,37,Trabajador Dependiente,Casado,Universitario,0,7322276,0,0,Fono Particular,5,0,0,Under 45,0,Traditional Mortgage Families,97.0,22
+118978,1989-03-02,37,Trabajador Dependiente,Divorciado,Universitario,0,7266310,0,0,Celular,1,0,0,Under 45,2,Independent Customers,97.0,23
+142424,1988-12-23,37,Trabajador Dependiente,Soltero,Universitario,0,7202928,0,1,Emailing,1,0,1,Under 45,1,Professional Singles,97.0,24
+143443,1989-03-27,37,Trabajador Dependiente,Casado,Universitario,0,6686447,0,0,Emailing,2,0,0,Under 45,0,Traditional Mortgage Families,97.0,25
+129312,1987-06-26,38,Trabajador Dependiente,Casado,Universitario,0,5325105,0,1,Fono Particular,3,0,1,Under 45,0,Traditional Mortgage Families,97.0,26
+128156,1990-05-02,36,Trabajador Dependiente,Casado,Universitario,0,5004346,0,1,Emailing,3,1,2,Under 45,0,Traditional Mortgage Families,97.0,27
+110529,1986-06-19,39,Gerente,Casado,Técnico Profesional,0,4592949,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,97.0,28
+114359,1989-08-26,36,Trabajador Dependiente,Divorciado,Universitario,0,4516356,0,0,Emailing,4,0,0,Under 45,2,Independent Customers,97.0,29
+130966,1987-01-14,39,Trabajador Dependiente,Casado,Universitario,0,4395832,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,97.0,30
+137583,1990-03-13,36,Trabajador Dependiente,Casado,Universitario,0,4314544,1,1,Celular,0,0,2,Under 45,3,Digital Mortgage Families,97.0,31
+110407,1988-12-21,37,Trabajador Dependiente,Casado,Universitario,0,4106867,0,1,Celular,1,0,1,Under 45,3,Digital Mortgage Families,97.0,32
+111751,1990-03-21,36,Trabajador Dependiente,Casado,Universitario,0,4080371,1,0,Celular,1,0,1,Under 45,3,Digital Mortgage Families,97.0,33
+141299,1988-04-17,38,Trabajador Dependiente,Casado,Universitario,0,3888581,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,97.0,34
+116982,1990-03-07,36,Trabajador Dependiente,Divorciado,Universitario,0,3843261,1,1,Celular,3,1,3,Under 45,2,Independent Customers,97.0,35
+120586,1989-01-17,37,Trabajador Dependiente,Soltero,Universitario,0,3526242,0,0,Emailing,7,0,0,Under 45,1,Professional Singles,97.0,36
+143498,1989-09-02,36,Trabajador Dependiente,Casado,Universitario,0,3451468,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,97.0,37
+104667,1986-12-25,39,Trabajador Dependiente,Casado,Universitario,0,3221768,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,97.0,38
+121353,1987-06-09,38,Trabajador Dependiente,Casado,Universitario,0,3113887,0,0,Celular,0,0,0,Under 45,3,Digital Mortgage Families,97.0,39
+113053,1987-02-05,39,Trabajador Dependiente,Casado,Universitario,0,3064873,0,0,Emailing,1,0,0,Under 45,0,Traditional Mortgage Families,97.0,40
+125345,1989-08-10,36,Trabajador Dependiente,Soltero,Universitario,0,2974558,1,0,Celular,3,0,1,Under 45,1,Professional Singles,97.0,41
+110974,1988-12-30,37,Trabajador Dependiente,Casado,Universitario,0,2732374,0,0,Emailing,2,0,0,Under 45,0,Traditional Mortgage Families,97.0,42
+140144,1987-05-25,39,Gerente,Casado,Técnico Profesional,0,2587917,1,1,Celular,4,0,2,Under 45,3,Digital Mortgage Families,97.0,43
+140799,1990-04-13,36,Trabajador Dependiente,Soltero,Universitario,0,2583409,0,0,Emailing,2,0,0,Under 45,1,Professional Singles,97.0,44
+100345,1989-01-31,37,Trabajador Dependiente,Casado,Universitario,0,2562772,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,97.0,45
+114555,1988-10-11,37,Trabajador Dependiente,Casado,Universitario,0,2553845,1,0,Celular,2,1,2,Under 45,3,Digital Mortgage Families,97.0,46
+105529,1988-10-29,37,Trabajador Dependiente,Casado,Universitario,0,2473428,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,97.0,47
+114757,1988-10-28,37,Trabajador Dependiente,Soltero,Universitario,0,2455452,0,0,Fono Particular,4,0,0,Under 45,1,Professional Singles,97.0,48
+120877,1988-04-20,38,Trabajador Dependiente,Casado,Universitario,0,2450205,1,0,Emailing,3,0,1,Under 45,0,Traditional Mortgage Families,97.0,49
+103983,1987-10-20,38,Trabajador Dependiente,Casado,Universitario,0,2342321,0,0,Celular,6,0,0,Under 45,3,Digital Mortgage Families,97.0,50
+140176,1987-11-09,38,Trabajador Dependiente,Casado,Universitario,0,2272934,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,97.0,51
+131082,1987-08-07,38,Trabajador Dependiente,Casado,Universitario,0,2266913,1,0,Emailing,6,1,2,Under 45,0,Traditional Mortgage Families,97.0,52
+132568,1989-03-19,37,Trabajador Dependiente,Divorciado,Universitario,0,2237478,0,0,Celular,4,1,1,Under 45,2,Independent Customers,97.0,53
+126217,1988-08-09,37,Trabajador Dependiente,Casado,Universitario,0,2137935,0,0,Fono Particular,6,0,0,Under 45,0,Traditional Mortgage Families,97.0,54
+115159,1989-08-12,36,Trabajador Dependiente,Casado,Universitario,0,2133761,1,0,Celular,1,0,1,Under 45,3,Digital Mortgage Families,97.0,55
+123961,1989-11-30,36,Trabajador Dependiente,Casado,Universitario,0,2124289,0,1,Emailing,1,0,1,Under 45,0,Traditional Mortgage Families,97.0,56
+130311,1989-09-23,36,Gerente,Casado,Universitario,0,1771883,0,1,Celular,0,0,1,Under 45,3,Digital Mortgage Families,97.0,57
+106402,1989-10-15,36,Gerente,Casado,Universitario,0,1440792,0,1,Celular,5,0,1,Under 45,3,Digital Mortgage Families,97.0,58
+138424,1986-09-03,39,Gerente,Casado,Universitario,0,1372291,1,0,Emailing,3,0,1,Under 45,0,Traditional Mortgage Families,97.0,59
+137199,1988-01-03,38,Gerente,Casado,Universitario,0,1368551,0,1,Celular,4,0,1,Under 45,3,Digital Mortgage Families,97.0,60
+130239,1988-02-24,38,Gerente,Casado,Universitario,0,1305626,0,0,Celular,3,1,1,Under 45,3,Digital Mortgage Families,97.0,61
+125500,1990-04-21,36,Empresario,Soltero,Universitario,0,1242549,0,0,Celular,4,0,0,Under 45,1,Professional Singles,97.0,62
+129959,1989-06-26,36,Gerente,Divorciado,Universitario,0,1230749,1,0,Fono Particular,2,0,1,Under 45,2,Independent Customers,97.0,63
+129449,1989-12-03,36,Gerente,Casado,Universitario,0,1148565,0,0,Celular,2,0,0,Under 45,3,Digital Mortgage Families,97.0,64
+128789,1988-04-29,38,Gerente,Casado,Universitario,0,1097224,1,1,Celular,1,0,2,Under 45,3,Digital Mortgage Families,97.0,65
+112896,1988-12-29,37,Trabajador Independiente,Casado,Universitario,0,7733405,0,1,Celular,2,0,1,Under 45,3,Digital Mortgage Families,96.0,66
+121250,1985-11-30,40,Gerente,Casado,Universitario,0,38377215,1,0,Emailing,2,0,1,Under 45,0,Traditional Mortgage Families,95.0,67
+134420,1983-08-03,42,Empresario,Casado,Universitario,0,19357263,1,1,Emailing,3,0,2,Under 45,0,Traditional Mortgage Families,95.0,68
+124969,1981-09-30,44,Gerente,Divorciado,Universitario,0,16618546,0,0,Celular,4,0,0,Under 45,2,Independent Customers,95.0,69
+142406,1982-11-06,43,Gerente,Soltero,Universitario,0,7300643,0,0,Celular,1,0,0,Under 45,1,Professional Singles,95.0,70
+130353,1982-05-08,44,Empresario,Soltero,Universitario,0,4735419,0,0,Celular,1,1,1,Under 45,1,Professional Singles,95.0,71
+137189,1984-12-14,41,Gerente,Casado,Universitario,0,4328273,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,95.0,72
+115174,1983-04-16,43,Gerente,Casado,Universitario,0,3737961,0,0,Emailing,0,0,0,Under 45,0,Traditional Mortgage Families,95.0,73
+133994,1985-12-27,40,Gerente,Soltero,Universitario,0,3234565,0,0,Celular,1,0,0,Under 45,1,Professional Singles,95.0,74
+117517,1984-07-18,41,Gerente,Casado,Universitario,0,3114643,0,0,Celular,4,0,0,Under 45,3,Digital Mortgage Families,95.0,75
+131223,1982-04-08,44,Gerente,Casado,Universitario,0,2870402,0,0,Celular,2,0,0,Under 45,3,Digital Mortgage Families,95.0,76
+105358,1985-01-01,41,Gerente,Casado,Universitario,0,2801965,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,95.0,77
+124918,1982-04-20,44,Gerente,Soltero,Universitario,0,2775571,1,0,Celular,3,0,1,Under 45,1,Professional Singles,95.0,78
+122760,1982-11-16,43,Gerente,Soltero,Universitario,0,2671839,1,1,Celular,1,0,2,Under 45,1,Professional Singles,95.0,79
+112385,1982-12-29,43,Gerente,Soltero,Universitario,0,2360776,0,0,Emailing,5,0,0,Under 45,1,Professional Singles,95.0,80
+109318,1986-01-17,40,Empresario,Soltero,Universitario,0,2147275,0,0,Celular,3,0,0,Under 45,1,Professional Singles,95.0,81
+101241,1986-04-03,40,Gerente,Casado,Universitario,0,2142784,1,0,Emailing,2,1,2,Under 45,0,Traditional Mortgage Families,95.0,82
+119435,1985-10-24,40,Gerente,Casado,Universitario,0,2012658,0,0,Emailing,1,0,0,Under 45,0,Traditional Mortgage Families,95.0,83
+137466,1987-10-07,38,Técnico,Casado,Universitario,0,1272280,1,1,Celular,2,1,3,Under 45,3,Digital Mortgage Families,95.0,84
+139048,1989-06-14,36,Técnico,Soltero,Universitario,0,1209346,1,0,Emailing,2,0,1,Under 45,1,Professional Singles,95.0,85
+116055,1989-02-05,37,Técnico,Casado,Universitario,0,1135604,1,0,Celular,0,0,1,Under 45,3,Digital Mortgage Families,95.0,86
+101164,1989-02-04,37,Técnico,Soltero,Universitario,0,1113072,0,0,Celular,0,0,0,Under 45,1,Professional Singles,95.0,87
+111365,1989-03-20,37,Técnico,Casado,Universitario,0,1068341,1,1,Emailing,0,0,2,Under 45,0,Traditional Mortgage Families,95.0,88
+127939,1989-11-22,36,Técnico,Soltero,Universitario,0,1051933,0,0,Emailing,0,0,0,Under 45,1,Professional Singles,95.0,89
+107983,1987-10-22,38,Técnico,Casado,Universitario,0,1018086,0,0,Celular,0,0,0,Under 45,3,Digital Mortgage Families,95.0,90
+128071,1988-06-15,37,Técnico,Soltero,Universitario,0,1004714,1,0,Fono Particular,2,0,1,Under 45,1,Professional Singles,95.0,91
+141769,1987-09-24,38,Trabajador Dependiente,Soltero,Técnico Profesional,0,2448128,1,0,Celular,3,0,1,Under 45,1,Professional Singles,94.0,92
+133768,1988-06-24,37,Trabajador Dependiente,Casado,Técnico Profesional,0,2307794,1,0,Fono Particular,4,0,1,Under 45,0,Traditional Mortgage Families,94.0,93
+145191,1988-01-27,38,Trabajador Dependiente,Casado,Universitario,0,1854577,1,0,Emailing,2,1,2,Under 45,0,Traditional Mortgage Families,94.0,94
+106258,1987-07-04,38,Trabajador Dependiente,Casado,Universitario,0,1854210,0,0,Emailing,4,1,1,Under 45,0,Traditional Mortgage Families,94.0,95
+100739,1987-12-22,38,Trabajador Dependiente,Casado,Universitario,0,1845199,0,0,Emailing,4,0,0,Under 45,0,Traditional Mortgage Families,94.0,96
+108167,1986-11-30,39,Trabajador Dependiente,Divorciado,Universitario,0,1766774,0,0,Emailing,3,0,0,Under 45,2,Independent Customers,94.0,97
+134859,1986-12-02,39,Trabajador Dependiente,Casado,Universitario,0,1679252,1,0,Emailing,2,0,1,Under 45,0,Traditional Mortgage Families,94.0,98
+144454,1987-09-10,38,Trabajador Dependiente,Casado,Universitario,0,1638418,1,1,Emailing,3,0,2,Under 45,0,Traditional Mortgage Families,94.0,99
+136428,1989-12-10,36,Trabajador Dependiente,Casado,Universitario,0,1631135,0,1,Emailing,1,0,1,Under 45,0,Traditional Mortgage Families,94.0,100
+119030,1987-09-01,38,Trabajador Dependiente,Casado,Universitario,0,1597952,0,0,Emailing,3,0,0,Under 45,0,Traditional Mortgage Families,94.0,101
+106410,1988-08-28,37,Trabajador Dependiente,Soltero,Universitario,0,1533466,0,0,Emailing,2,0,0,Under 45,1,Professional Singles,94.0,102
+118985,1988-07-28,37,Trabajador Dependiente,Divorciado,Universitario,0,1522079,0,0,Celular,3,0,0,Under 45,2,Independent Customers,94.0,103
+127608,1988-02-27,38,Trabajador Dependiente,Soltero,Universitario,0,1514965,1,1,Celular,2,1,3,Under 45,1,Professional Singles,94.0,104
+123600,1989-09-17,36,Trabajador Dependiente,Soltero,Universitario,0,1489905,0,0,Celular,3,0,0,Under 45,1,Professional Singles,94.0,105
+102429,1986-08-05,39,Trabajador Dependiente,Casado,Universitario,0,1477745,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,94.0,106
+113780,1987-04-25,39,Trabajador Dependiente,Soltero,Universitario,0,1472476,0,1,Celular,3,0,1,Under 45,1,Professional Singles,94.0,107
+102232,1987-06-30,38,Trabajador Dependiente,Casado,Universitario,0,1467495,0,0,Celular,7,0,0,Under 45,3,Digital Mortgage Families,94.0,108
+108635,1987-09-23,38,Trabajador Dependiente,Casado,Universitario,0,1466251,0,0,Fono Particular,2,0,0,Under 45,0,Traditional Mortgage Families,94.0,109
+119340,1990-03-28,36,Trabajador Dependiente,Soltero,Universitario,0,1436566,0,0,Celular,3,0,0,Under 45,1,Professional Singles,94.0,110
+117053,1989-02-13,37,Gerente,Soltero,Técnico Profesional,0,1432680,0,1,Celular,0,0,1,Under 45,1,Professional Singles,94.0,111
+114627,1989-07-13,36,Trabajador Dependiente,Casado,Universitario,0,1406895,1,1,Celular,2,0,2,Under 45,3,Digital Mortgage Families,94.0,112
+134957,1987-06-22,38,Trabajador Dependiente,Casado,Universitario,0,1351145,0,1,Celular,2,0,1,Under 45,3,Digital Mortgage Families,94.0,113
+136803,1987-09-26,38,Trabajador Dependiente,Casado,Universitario,0,1318108,1,1,Fono Particular,2,0,2,Under 45,0,Traditional Mortgage Families,94.0,114
+126061,1987-03-06,39,Trabajador Dependiente,Casado,Universitario,0,1250065,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,94.0,115
+109993,1986-07-06,39,Trabajador Dependiente,Casado,Universitario,0,1231256,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,94.0,116
+140326,1987-05-17,39,Trabajador Dependiente,Soltero,Universitario,0,1215288,0,0,Celular,4,0,0,Under 45,1,Professional Singles,94.0,117
+141233,1990-04-22,36,Trabajador Dependiente,Soltero,Universitario,0,1181682,0,0,Celular,4,0,0,Under 45,1,Professional Singles,94.0,118
+112366,1988-07-01,37,Trabajador Dependiente,Casado,Universitario,0,1129017,1,1,Celular,6,1,3,Under 45,3,Digital Mortgage Families,94.0,119
+132771,1988-08-14,37,Trabajador Dependiente,Casado,Universitario,0,1123632,1,1,Emailing,1,0,2,Under 45,0,Traditional Mortgage Families,94.0,120
+131463,1990-05-18,36,Trabajador Dependiente,Casado,Universitario,0,1096507,1,0,Fono Particular,1,0,1,Under 45,0,Traditional Mortgage Families,94.0,121
+113186,1986-08-04,39,Trabajador Dependiente,Casado,Universitario,0,1079216,1,1,Emailing,4,0,2,Under 45,0,Traditional Mortgage Families,94.0,122
+105828,1987-07-13,38,Trabajador Dependiente,Casado,Universitario,0,1074813,0,0,Celular,4,0,0,Under 45,3,Digital Mortgage Families,94.0,123
+130345,1988-05-08,38,Trabajador Dependiente,Casado,Universitario,0,1064932,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,94.0,124
+100604,1987-09-11,38,Trabajador Dependiente,Casado,Universitario,0,1059924,0,0,Celular,3,0,0,Under 45,3,Digital Mortgage Families,94.0,125
+130488,1989-12-24,36,Trabajador Dependiente,Soltero,Universitario,0,1028523,1,0,Fono Particular,4,0,1,Under 45,1,Professional Singles,94.0,126
+130465,1987-04-22,39,Trabajador Dependiente,Divorciado,Universitario,0,1019346,1,0,Celular,1,0,1,Under 45,2,Independent Customers,94.0,127
+136240,1989-11-06,36,Trabajador Dependiente,Divorciado,Universitario,0,1014203,1,1,Fono Particular,2,0,2,Under 45,2,Independent Customers,94.0,128
+107757,1988-12-12,37,Trabajador Dependiente,Casado,Universitario,0,1007317,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,94.0,129
+135550,1988-01-04,38,Trabajador Dependiente,Casado,Universitario,0,1000696,1,0,Emailing,2,0,1,Under 45,0,Traditional Mortgage Families,94.0,130
+117967,1986-01-29,40,Técnico,Soltero,Universitario,0,6368777,0,0,Celular,2,0,0,Under 45,1,Professional Singles,93.0,131
+120215,1986-03-02,40,Técnico,Soltero,Universitario,0,5272140,0,0,Celular,2,0,0,Under 45,1,Professional Singles,93.0,132
+101700,1982-03-16,44,Técnico,Casado,Universitario,0,4830929,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,93.0,133
+117761,1982-07-02,43,Técnico,Casado,Universitario,0,4100016,1,0,Emailing,1,1,2,Under 45,0,Traditional Mortgage Families,93.0,134
+126206,1985-02-16,41,Técnico,Casado,Universitario,0,3753530,1,0,Celular,2,1,2,Under 45,3,Digital Mortgage Families,93.0,135
+115625,1985-02-02,41,Técnico,Casado,Universitario,0,3457037,0,0,Celular,3,0,0,Under 45,3,Digital Mortgage Families,93.0,136
+140171,1981-06-14,44,Técnico,Casado,Universitario,0,2664682,1,0,Emailing,3,0,1,Under 45,0,Traditional Mortgage Families,93.0,137
+105451,1988-08-02,37,Trabajador Independiente,Soltero,Universitario,0,1435823,1,0,Celular,2,0,1,Under 45,1,Professional Singles,93.0,138
+139246,1988-03-04,38,Gerente,Casado,Universitario,0,870688,0,0,Celular,3,0,0,Under 45,3,Digital Mortgage Families,93.0,139
+123974,1989-10-08,36,Gerente,Casado,Universitario,0,856957,1,0,Celular,3,0,1,Under 45,3,Digital Mortgage Families,93.0,140
+144301,1988-08-26,37,Gerente,Casado,Universitario,0,854894,0,1,Fono Particular,2,0,1,Under 45,0,Traditional Mortgage Families,93.0,141
+106017,1988-02-13,38,Gerente,Casado,Universitario,0,848842,1,0,Emailing,3,0,1,Under 45,0,Traditional Mortgage Families,93.0,142
+143973,1987-04-16,39,Gerente,Casado,Universitario,0,842464,1,0,Celular,1,0,1,Under 45,3,Digital Mortgage Families,93.0,143
+104816,1989-12-07,36,Gerente,Casado,Universitario,0,814870,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,93.0,144
+140545,1988-03-27,38,Gerente,Casado,Universitario,0,792889,1,1,Fono Particular,0,0,2,Under 45,0,Traditional Mortgage Families,93.0,145
+100509,1987-10-18,38,Gerente,Casado,Universitario,0,740291,0,1,Emailing,1,0,1,Under 45,0,Traditional Mortgage Families,93.0,146
+121714,1989-01-12,37,Empresario,Soltero,Universitario,0,664174,0,0,Emailing,2,0,0,Under 45,1,Professional Singles,93.0,147
+127148,1989-01-05,37,Gerente,Soltero,Universitario,0,657645,0,0,Celular,0,0,0,Under 45,1,Professional Singles,93.0,148
+139829,1989-05-28,37,Gerente,Casado,Universitario,0,653400,0,1,Celular,3,0,1,Under 45,3,Digital Mortgage Families,93.0,149
+113359,1988-02-14,38,Gerente,Casado,Universitario,0,652519,0,1,Celular,1,0,1,Under 45,3,Digital Mortgage Families,93.0,150
+135012,1986-11-11,39,Gerente,Casado,Universitario,0,512636,0,0,Celular,2,0,0,Under 45,3,Digital Mortgage Families,93.0,151
+129167,1988-10-22,37,Gerente,Casado,Universitario,0,494470,0,1,Celular,3,0,1,Under 45,3,Digital Mortgage Families,93.0,152
+104661,1987-06-06,38,Gerente,Divorciado,Universitario,0,484868,1,1,Celular,5,0,2,Under 45,2,Independent Customers,93.0,153
+125617,1988-05-30,38,Gerente,Soltero,Universitario,0,420988,1,0,Emailing,1,1,2,Under 45,1,Professional Singles,93.0,154
+107876,1987-10-16,38,Gerente,Soltero,Universitario,0,417997,0,0,Celular,2,0,0,Under 45,1,Professional Singles,93.0,155
+132852,1987-04-15,39,Gerente,Soltero,Universitario,0,407360,0,0,Celular,2,0,0,Under 45,1,Professional Singles,93.0,156
+111171,1989-04-06,37,Gerente,Casado,Universitario,0,404010,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,93.0,157
+104028,1987-07-04,38,Gerente,Casado,Universitario,0,352524,1,0,Celular,3,0,1,Under 45,3,Digital Mortgage Families,93.0,158
+137871,1987-03-04,39,Gerente,Soltero,Universitario,0,350334,0,0,Fono Particular,2,0,0,Under 45,1,Professional Singles,93.0,159
+100606,1987-03-28,39,Empresario,Divorciado,Universitario,0,328498,0,0,Celular,3,0,0,Under 45,2,Independent Customers,93.0,160
+127073,1989-07-19,36,Gerente,Casado,Universitario,0,326595,0,0,Celular,3,0,0,Under 45,3,Digital Mortgage Families,93.0,161
+145089,1986-09-19,39,Gerente,Casado,Universitario,0,306370,0,0,Celular,3,0,0,Under 45,3,Digital Mortgage Families,93.0,162
+116760,1988-05-28,38,Gerente,Soltero,Universitario,0,297492,1,0,Celular,3,0,1,Under 45,1,Professional Singles,93.0,163
+104209,1988-07-06,37,Gerente,Soltero,Universitario,0,287199,0,0,Fono Particular,7,0,0,Under 45,1,Professional Singles,93.0,164
+107936,1989-06-15,36,Gerente,Casado,Universitario,0,276331,1,1,Celular,3,0,2,Under 45,3,Digital Mortgage Families,93.0,165
+126492,1986-07-14,39,Gerente,Soltero,Universitario,0,258187,0,0,Celular,3,1,1,Under 45,1,Professional Singles,93.0,166
+141326,1990-02-04,36,Empresario,Soltero,Universitario,0,253811,1,0,Celular,4,0,1,Under 45,1,Professional Singles,93.0,167
+125557,1989-12-03,36,Empresario,Divorciado,Universitario,0,249035,0,1,Fono Particular,0,0,1,Under 45,2,Independent Customers,93.0,168
+136595,1987-05-27,39,Gerente,Casado,Universitario,0,244778,0,0,Celular,0,0,0,Under 45,3,Digital Mortgage Families,93.0,169
+110149,1990-01-10,36,Gerente,Divorciado,Universitario,0,205762,0,1,Celular,2,0,1,Under 45,2,Independent Customers,93.0,170
+114885,1989-01-06,37,Gerente,Casado,Universitario,0,163369,0,0,Emailing,5,0,0,Under 45,0,Traditional Mortgage Families,93.0,171
+122739,1990-01-30,36,Gerente,Casado,Universitario,0,149653,0,0,Emailing,3,0,0,Under 45,0,Traditional Mortgage Families,93.0,172
+107413,1986-11-26,39,Gerente,Divorciado,Universitario,0,146193,1,0,Celular,1,0,1,Under 45,2,Independent Customers,93.0,173
+143950,1987-10-07,38,Gerente,Casado,Universitario,0,129708,1,0,Celular,2,0,1,Under 45,3,Digital Mortgage Families,93.0,174
+117071,1990-02-09,36,Gerente,Casado,Universitario,0,119268,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,93.0,175
+117341,1986-08-08,39,Empresario,Soltero,Universitario,0,107784,1,0,Emailing,3,0,1,Under 45,1,Professional Singles,93.0,176
+102737,1990-01-21,36,Gerente,Casado,Universitario,0,83305,0,0,Celular,2,0,0,Under 45,3,Digital Mortgage Families,93.0,177
+108386,1988-01-20,38,Gerente,Casado,Universitario,0,56628,1,0,Celular,7,0,1,Under 45,3,Digital Mortgage Families,93.0,178
+139765,1989-07-28,36,Gerente,Soltero,Universitario,0,42131,1,1,Fono Particular,2,0,2,Under 45,1,Professional Singles,93.0,179
+141457,1988-12-31,37,Gerente,Casado,Universitario,0,39267,1,0,Celular,5,0,1,Under 45,3,Digital Mortgage Families,93.0,180
+139801,1984-10-02,41,Trabajador Dependiente,Casado,Universitario,0,48079483,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,92.0,181
+107766,1986-03-15,40,Trabajador Dependiente,Casado,Universitario,0,21250719,1,0,Emailing,3,0,1,Under 45,0,Traditional Mortgage Families,92.0,182
+132331,1981-08-21,44,Trabajador Dependiente,Casado,Universitario,0,19484649,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,92.0,183
+120488,1982-11-05,43,Trabajador Dependiente,Soltero,Universitario,0,14348456,0,0,Fono Particular,1,1,1,Under 45,1,Professional Singles,92.0,184
+100557,1981-12-01,44,Trabajador Dependiente,Casado,Universitario,0,6555016,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,92.0,185
+104913,1983-08-08,42,Trabajador Dependiente,Casado,Universitario,0,6526364,0,1,Emailing,3,1,2,Under 45,0,Traditional Mortgage Families,92.0,186
+110246,1984-04-23,42,Trabajador Dependiente,Casado,Universitario,0,6372208,1,1,Celular,2,0,2,Under 45,3,Digital Mortgage Families,92.0,187
+104925,1983-01-31,43,Trabajador Dependiente,Soltero,Universitario,0,6185341,0,0,Celular,5,0,0,Under 45,1,Professional Singles,92.0,188
+110999,1983-06-15,42,Trabajador Dependiente,Casado,Universitario,0,6055816,1,0,Emailing,2,0,1,Under 45,0,Traditional Mortgage Families,92.0,189
+129554,1982-07-21,43,Trabajador Dependiente,Casado,Universitario,0,4092261,0,0,Emailing,2,0,0,Under 45,0,Traditional Mortgage Families,92.0,190
+142900,1985-06-04,40,Trabajador Dependiente,Divorciado,Universitario,0,3922286,0,0,Celular,5,0,0,Under 45,2,Independent Customers,92.0,191
+106594,1985-04-10,41,Trabajador Dependiente,Casado,Universitario,0,3809403,1,0,Emailing,4,0,1,Under 45,0,Traditional Mortgage Families,92.0,192
+127679,1981-09-18,44,Trabajador Dependiente,Casado,Universitario,0,3692368,0,1,Celular,1,1,2,Under 45,3,Digital Mortgage Families,92.0,193
+126744,1986-04-03,40,Trabajador Dependiente,Casado,Universitario,0,3581498,1,0,Celular,4,0,1,Under 45,3,Digital Mortgage Families,92.0,194
+138447,1984-05-09,42,Trabajador Dependiente,Casado,Universitario,0,3476207,1,0,Fono Particular,4,0,1,Under 45,0,Traditional Mortgage Families,92.0,195
+111179,1984-06-15,41,Trabajador Dependiente,Casado,Universitario,0,3330339,0,0,Celular,0,0,0,Under 45,3,Digital Mortgage Families,92.0,196
+104841,1985-04-26,41,Trabajador Dependiente,Casado,Universitario,0,3260188,1,0,Emailing,1,0,1,Under 45,0,Traditional Mortgage Families,92.0,197
+131415,1981-08-03,44,Gerente,Casado,Técnico Profesional,0,3186677,1,0,Fono Particular,4,0,1,Under 45,0,Traditional Mortgage Families,92.0,198
+105970,1985-11-16,40,Trabajador Dependiente,Casado,Universitario,0,2998154,0,0,Celular,1,0,0,Under 45,3,Digital Mortgage Families,92.0,199
+141060,1983-08-25,42,Trabajador Dependiente,Casado,Universitario,0,2879941,0,0,Celular,0,0,0,Under 45,3,Digital Mortgage Families,92.0,200

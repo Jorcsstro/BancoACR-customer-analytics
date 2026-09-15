@@ -1,0 +1,18 @@
+{
+  "rows_processed": 45200,
+  "selected_k": 4,
+  "silhouette": 0.1634,
+  "priority_customers": 200,
+  "quality": {
+    "rows": 45200,
+    "duplicate_customer_ids": 0,
+    "missing_cells": 0,
+    "invalid_ages": 0,
+    "invalid_binary_values": 0,
+    "passed": true
+  },
+  "under_45_portfolio_pct": 2.9,
+  "priority_under_45_pct": 100.0,
+  "priority_no_arrears_pct": 100.0,
+  "priority_average_balance": 3543473.83
+}
