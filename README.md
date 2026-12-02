@@ -1,8 +1,8 @@
-# ACR Customer Analytics and Reporting Pipeline
+# Banco ACR — Pipeline de Analítica y Segmentación de Clientes
 
 Proyecto de portafolio que convierte una cartera bancaria en información útil para decisiones comerciales. El flujo automatiza la generación o carga de datos, los controles de calidad, la transformación, la segmentación de clientes, la priorización mediante scoring y la publicación de resultados para reportería.
 
-El caso se originó en un proyecto académico de Inteligencia de Negocios desarrollado por BJM Solutions. Esta versión amplía el flujo original de Orange con Python, pandas, scikit-learn, SQLite, pruebas automatizadas y una interfaz de consulta.
+El caso se originó en un proyecto académico de Inteligencia de Negocios desarrollado en **INACAP** por BJM Solutions. Esta versión amplía el flujo original de Orange con Python, pandas, scikit-learn, SQLite, pruebas automatizadas y un dashboard interactivo de consulta.
 
 ## Resultados demostrados
 
@@ -99,7 +99,7 @@ Python, pandas, NumPy, scikit-learn, SQLite, SQL, Matplotlib, Seaborn, Streamlit
 
 ## Autoría
 
-Proyecto académico original desarrollado por Mayra Riquelme, Benjamín Arriagada y Jorge Castro. Profesionalización técnica y adaptación para portafolio realizada sobre el caso Banco ACR.
+Proyecto académico original desarrollado en **INACAP** por Mayra Riquelme, Benjamín Arriagada y Jorge Castro. Profesionalización técnica y adaptación para portafolio realizada sobre el caso Banco ACR.
 
 ## Uso responsable
 

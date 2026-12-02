@@ -39,7 +39,7 @@ def save_charts(cluster_summary: pd.DataFrame, k_validation: pd.DataFrame, outpu
         legend=False,
         ax=axis,
     )
-    axis.set(title="Customer distribution by segment", xlabel="Customers", ylabel="")
+    axis.set(title="Distribución de clientes por segmento", xlabel="Clientes", ylabel="")
     for container in axis.containers:
         axis.bar_label(container, fmt="{:,.0f}", padding=5, fontsize=10)
     figure.tight_layout()
@@ -54,7 +54,7 @@ def save_charts(cluster_summary: pd.DataFrame, k_validation: pd.DataFrame, outpu
         marker="o",
         linewidth=2.5,
         color="#2457D6",
-        label="Inertia",
+        label="Inercia",
     )
     right_axis.plot(
         k_validation["k"],
@@ -65,8 +65,8 @@ def save_charts(cluster_summary: pd.DataFrame, k_validation: pd.DataFrame, outpu
         label="Silhouette",
     )
     left_axis.axvline(4, color="#6B7280", linestyle="--", linewidth=1.5, alpha=0.8)
-    left_axis.text(4.05, left_axis.get_ylim()[0], "Selected k", color="#4B5563", fontsize=10, va="bottom")
-    left_axis.set(title="K-Means validation", xlabel="Number of clusters k", ylabel="Inertia")
+    left_axis.text(4.05, left_axis.get_ylim()[0], "k seleccionado", color="#4B5563", fontsize=10, va="bottom")
+    left_axis.set(title="Validación de K-Means", xlabel="Número de clusters (k)", ylabel="Inercia")
     right_axis.set_ylabel("Silhouette")
     left_axis.grid(alpha=0.25)
     handles_left, labels_left = left_axis.get_legend_handles_labels()
@@ -104,13 +104,13 @@ def write_run_outputs(
     )
     cluster_summary.to_csv(output_dir / "cluster_summary.csv", index=False)
     k_validation.to_csv(output_dir / "k_validation.csv", index=False)
-    executive = f"""# Executive summary
+    executive = f"""# Resumen ejecutivo
 
-The pipeline processed {summary['rows_processed']:,} customer records and passed the configured data-quality checks.
+El pipeline procesó {summary['rows_processed']:,} registros de clientes y superó todos los controles de calidad de datos configurados.
 
-K-Means was evaluated from k={int(k_validation['k'].min())} to k={int(k_validation['k'].max())}. The selected four-cluster model obtained a sampled Silhouette score of {summary['silhouette']:.3f}. The result is used for commercial segmentation, not credit-risk decisions.
+El algoritmo K-Means fue evaluado entre k={int(k_validation['k'].min())} y k={int(k_validation['k'].max())}. El modelo seleccionado de cuatro clusters obtuvo un índice Silhouette muestral de {summary['silhouette']:.3f}. Este resultado se utiliza para segmentación comercial y no para decisiones de riesgo crediticio.
 
-The scoring stage selected {summary['priority_customers']} reference customers. {summary['priority_under_45_pct']:.1f}% are under 45 and {summary['priority_no_arrears_pct']:.1f}% have no arrears in the synthetic dataset. Their average annual balance is CLP {summary['priority_average_balance']:,.0f}.
+La etapa de scoring seleccionó {summary['priority_customers']} clientes de referencia. El {summary['priority_under_45_pct']:.1f}% tiene menos de 45 años y el {summary['priority_no_arrears_pct']:.1f}% no registra mora en el dataset sintético. Su saldo medio anual es de CLP {summary['priority_average_balance']:,.0f}.
 """
     (output_dir / "executive_summary.md").write_text(executive, encoding="utf-8")
     save_charts(cluster_summary, k_validation, output_dir)

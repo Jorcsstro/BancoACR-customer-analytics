@@ -53,17 +53,17 @@ def assign_segment_names(data: pd.DataFrame) -> dict[int, str]:
     mapping: dict[int, str] = {}
 
     professional_singles = int(summary["single_rate"].idxmax())
-    mapping[professional_singles] = "Professional Singles"
+    mapping[professional_singles] = "Profesionales Solteros"
     remaining.remove(professional_singles)
 
     independent = int(summary.loc[list(remaining), "divorced_rate"].idxmax())
-    mapping[independent] = "Independent Customers"
+    mapping[independent] = "Clientes Independientes"
     remaining.remove(independent)
 
     digital_family = int(summary.loc[list(remaining), "mobile_rate"].idxmax())
-    mapping[digital_family] = "Digital Mortgage Families"
+    mapping[digital_family] = "Familias Hipotecarias Digitales"
     remaining.remove(digital_family)
 
     for cluster in remaining:
-        mapping[int(cluster)] = "Traditional Mortgage Families"
+        mapping[int(cluster)] = "Familias Hipotecarias Tradicionales"
     return mapping

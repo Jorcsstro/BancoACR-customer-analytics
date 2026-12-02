@@ -1,7 +1,7 @@
-# Executive summary
+# Resumen ejecutivo
 
-The pipeline processed 45,200 customer records and passed the configured data-quality checks.
+El pipeline procesó 45,200 registros de clientes y superó todos los controles de calidad de datos configurados.
 
-K-Means was evaluated from k=2 to k=7. The selected four-cluster model obtained a sampled Silhouette score of 0.163. The result is used for commercial segmentation, not credit-risk decisions.
+El algoritmo K-Means fue evaluado entre k=2 y k=7. El modelo seleccionado de cuatro clusters obtuvo un índice Silhouette muestral de 0.163. Este resultado se utiliza para segmentación comercial y no para decisiones de riesgo crediticio.
 
-The scoring stage selected 200 reference customers. 100.0% are under 45 and 100.0% have no arrears in the synthetic dataset. Their average annual balance is CLP 3,543,474.
+La etapa de scoring seleccionó 200 clientes de referencia. El 100.0% tiene menos de 45 años y el 100.0% no registra mora en el dataset sintético. Su saldo medio anual es de CLP 3,543,474.
