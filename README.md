@@ -20,7 +20,7 @@ El caso se originó en un proyecto académico de Inteligencia de Negocios desarr
 
 ## Arquitectura
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A[Datos CSV o generador] --> B[Controles de calidad]
     B --> C[Transformación e ingeniería]
@@ -30,13 +30,13 @@ flowchart TD
     F --> G[(SQLite)]
     G --> H[CSV JSON y gráficos]
     G --> I[Dashboard Streamlit]
-\`\`\`
+```
 
 ## Inicio rápido
 
 Requiere Python 3.11 o superior.
 
-\`\`\`bash
+```bash
 python -m venv .venv
 # Windows
 .venv\Scripts\activate
@@ -45,21 +45,21 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 python scripts/run_pipeline.py
-\`\`\`
+```
 
 La ejecución genera una base sintética determinista con el mismo esquema del caso académico. Esto permite mostrar el proyecto públicamente sin compartir información bancaria ni depender del archivo original.
 
 Para abrir el dashboard:
 
-\`\`\`bash
+```bash
 streamlit run dashboard/app.py
-\`\`\`
+```
 
 ## Uso con un archivo propio
 
-\`\`\`bash
+```bash
 python scripts/run_pipeline.py --input ruta/clientes.csv
-\`\`\`
+```
 
 El archivo debe respetar el esquema descrito en [docs/data_dictionary.md](docs/data_dictionary.md). El pipeline acepta los encabezados originales en español y los convierte al modelo interno.
 
@@ -67,29 +67,29 @@ El archivo debe respetar el esquema descrito en [docs/data_dictionary.md](docs/d
 
 | Archivo | Propósito |
 | --- | --- |
-| \`data/processed/customers_segmented.csv\` | Clientes con cluster y score |
-| \`data/processed/top_200_customers.csv\` | Clientes priorizados |
-| \`outputs/cluster_summary.csv\` | Perfil consolidado por segmento |
-| \`outputs/k_validation.csv\` | Comparación de inercia y Silhouette |
-| \`outputs/run_summary.json\` | Indicadores técnicos de la ejecución |
-| \`outputs/executive_summary.md\` | Resumen legible para negocio |
-| \`outputs/*.png\` | Gráficos listos para README o presentación |
-| \`data/acr_analytics.db\` | Base SQLite con tablas y vistas analíticas |
+| `data/processed/customers_segmented.csv` | Clientes con cluster y score |
+| `data/processed/top_200_customers.csv` | Clientes priorizados |
+| `outputs/cluster_summary.csv` | Perfil consolidado por segmento |
+| `outputs/k_validation.csv` | Comparación de inercia y Silhouette |
+| `outputs/run_summary.json` | Indicadores técnicos de la ejecución |
+| `outputs/executive_summary.md` | Resumen legible para negocio |
+| `outputs/*.png` | Gráficos listos para README o presentación |
+| `data/acr_analytics.db` | Base SQLite con tablas y vistas analíticas |
 
 ## Decisiones metodológicas
 
 - El identificador y la fecha de nacimiento se conservan para trazabilidad, pero no forman parte de las distancias de K-Means.
 - Las variables categóricas se codifican con one-hot encoding para evitar imponer un orden artificial.
 - Los valores extremos de saldo se limitan solo en la matriz del modelo mediante winsorización entre los percentiles 1 y 99. El dato original permanece sin cambios.
-- La selección de cuatro clusters conserva la decisión del proyecto original por interpretabilidad comercial, mientras \`k_validation.csv\` documenta alternativas.
+- La selección de cuatro clusters conserva la decisión del proyecto original por interpretabilidad comercial, mientras `k_validation.csv` documenta alternativas.
 - El scoring es una regla de priorización comercial explicable. No se presenta como modelo de riesgo crediticio.
 
 ## Calidad y pruebas
 
-\`\`\`bash
+```bash
 python -m unittest discover -s tests -v
 python -m compileall src dashboard scripts
-\`\`\`
+```
 
 La automatización de GitHub ejecuta estas verificaciones en cada push y pull request.
 
